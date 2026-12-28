@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import "./dashboard.css";
 import { createClient } from "@/lib/supabase/server";
 import { Activity, ArrowDownRight, ArrowUpRight, Boxes, CircleDollarSign, CreditCard, LayoutDashboard, LogOut, Package, Settings, Users, Wallet } from "lucide-react";
 
